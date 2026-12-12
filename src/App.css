@@ -1,0 +1,77 @@
+body{
+  background-color: #07182B
+}
+.form-style {
+  background-color: white;
+  padding: 50px;
+  border-radius: 15px;
+  width: 520px;
+  text-align: center;
+  box-shadow: 0 0 10px rgb(82, 81, 81);
+  margin: 50px auto;
+  color: #071B2B;
+}
+.form-style input{
+  width: 250px;
+  padding: 7px;
+}
+.form-style button{
+  padding: 9px;
+  border: 0;
+  border-radius: 7px;
+  background-color: rgb(43, 43, 252);
+  color: white;
+}
+.form-style button:hover{
+  cursor: pointer;
+  background-color: blue;
+}
+
+.container {
+  background-color: white;
+  padding: 50px;
+  border-radius: 15px;
+  width: 520px;
+  text-align: left;
+  box-shadow: 0 0 10px rgb(82, 81, 81);
+  margin: 50px auto;
+  color: #011424;
+}
+.ques-count{
+  text-align: left;
+}
+.heading{
+  text-align: center;
+  color: #0c314e;
+}
+
+.container button{
+  display: block;
+  padding: 9px;
+  width: 100%;
+  margin: 10px;
+  background-color: white;
+  border: 0;
+  border-radius: 7px;
+  box-shadow: 0 0 5px rgb(31, 23, 102);
+}
+.container button:hover{
+  background-color: #164870;
+  cursor: pointer;
+  color: white;
+}
+
+.result{
+  text-align: center;
+}
+.result h1{
+  color: rgb(1, 1, 92);
+}
+.success{
+  color: green;
+}
+.result button{
+  width: auto;
+  display: block;
+  margin: 15px auto;
+}
